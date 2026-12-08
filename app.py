@@ -23,6 +23,11 @@ pH = st.number_input("pH", min_value=0.0, max_value=14.0, value=7.0)
 temp = st.number_input("Temperature (°C)", min_value=0.0, max_value=100.0, value=25.0)
 
 if st.button("Predict ΔΔG"):
+    if wt == mt:
+        st.success("Predicted ΔΔG: 0.00 kcal/mol")
+        st.info("No Mutation (WT == MT) → Neutral")
+    else:
+
     blosum_score = get_blosum_score(wt, mt)
 
     feature_dict = {"blosum_score": blosum_score, "ph": pH, "temp_c": temp}
