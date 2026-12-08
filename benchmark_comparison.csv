@@ -1,0 +1,6 @@
+Model,Input Type,Pearson r,RMSE (kcal/mol),Test Dataset
+Our Neural Network (MLP),Sequence + BLOSUM62,0.13,2.294,FireProtDB + ProThermDB (Unseen Proteins)
+Our Random Forest (Baseline),Sequence + BLOSUM62,0.14,2.335,FireProtDB + ProThermDB (Unseen Proteins)
+I-Mutant 2.0 (Capriotti et al.),Sequence (SVM),0.45,1.48,Published ProTherm Benchmark
+mCSM (Pires et al.),3D Structure (Graph),0.51,1.38,Published ProTherm Benchmark
+DUET (Pires et al.),3D Structure (Consensus),0.55,1.32,Published ProTherm Benchmark
